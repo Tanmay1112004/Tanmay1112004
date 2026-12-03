@@ -1,186 +1,197 @@
-# ⚡️ **Tanmay — Full Stack Developer | AI Engineer | Data Wizard**
-
-### *“I build stuff that doesn’t break… most of the time.”*
-
+<!-- ===================== HEADER BANNER ===================== -->
 <div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbThnMDUydnkxaWwxc2o1MWRweTNzdGFkM2RrYzA2OXNoNG03MGJhOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/dWesBcTLavkZuG35MI/giphy.gif" height="220" />
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=240&section=header&text=Tanmay%20Kshirsagar&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Cloud%20%7C%20AWS%20%7C%20DevOps%20Engineer&descSize=22&descAlignY=58&animation=fadeIn" width="100%" />
+ 
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=☁️+Building+Scalable+Cloud+Infrastructure;🐧+Linux+%7C+Bash+%7C+Automation;⚙️+CI%2FCD+with+Jenkins+%26+GitHub+Actions;🏗️+Infrastructure+as+Code+with+Terraform;🐳+Docker+%7C+☸️+Kubernetes" alt="Typing SVG" />
+</a>
+ 
+<br/>
+ 
+![Profile Views](https://komarev.com/ghpvc/?username=Tanmay1112004&label=Profile%20Views&color=0e75b6&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/Tanmay1112004?style=for-the-badge&logo=github&color=24292e)
+![Open To Work](https://img.shields.io/badge/Open%20To%20Work-Cloud%20%7C%20DevOps%20%7C%20AWS-00C853?style=for-the-badge)
+ 
 </div>
-
+ 
 ---
-
-# 👋 **Yo, I’m Tanmay**
-
-I’m your friendly neighborhood **AI engineer + full-stack dev + data analytics dude** who somehow does
-*software dev, business analysis, cloud, devops, MERN stack,*
-and still has time to give career advice to half the engineering college population.
-
-I build:
-
-* 🔥 AI stuff
-* 🔥 Web apps
-* 🔥 Dashboards
-* 🔥 Automation tools
-* 🔥 …and questionable late-night ideas that somehow work
-
-If it involves **LLMs, React, Python, data, cloud, or vibes** — I’m in.
-
+ 
+## 👨‍💻 About Me
+ 
+```yaml
+name:      Tanmay Kshirsagar
+role:      Aspiring Cloud & DevOps Engineer
+education: Computer Engineering Graduate
+focus:     [AWS, Linux, CI/CD, Terraform, Docker, Kubernetes]
+learning:  [Kubernetes, ArgoCD, Prometheus, Grafana, Trivy]
+looking:   Entry-level Cloud / AWS / DevOps / Linux roles
+motto:     "Learn. Build. Automate. Deploy. Repeat."
+```
+ 
 ---
-
-# 🧠 **My Tech Stack (a.k.a My Skill Issue Fixers)**
-
-### 💻 **Languages**
-
-* Python (love story)
-* C++ (DSA trauma)
-* JavaScript/TypeScript (MERN mode ON)
-
-### 🤖 **AI + GenAI + ML**
-
-* TensorFlow, PyTorch
-* HuggingFace, LangChain
-* RAG systems, Finetuning, Embeddings
-* NLP, CV, Transformers
-* Model training, optimization & deployment
-
-### 📊 **Data Engineering / Analytics**
-
-* NumPy, Pandas
-* MySQL, PostgreSQL
-* Power BI
-* Feature engineering, EDA, dashboards
-
-### 🧱 **Full Stack (MERN + Next.js)**
-
-* React.js
-* Node.js
-* Express.js
-* MongoDB
-* Next.js
-* REST APIs, auth, deployment
-
-### ☁️ **Cloud & DevOps**
-
-* AWS
-* Docker
-* Git & GitHub CI/CD
-* Streamlit, Flask, FastAPI
-
-### 🎨 **Design + Tools**
-
-* VS Code
-* Canva
-* Figma basics
-* Postman
-
----
-
-# 🚀 **Flagship Projects (The Ones I Brag About)**
-
-### 🧾 **Voice-Activated Banking Assistant**
-
-*An AI that fills bank forms for you because typing is overrated.*
-
-* Multi-lingual (Hindi/Odia/English → structured English)
-* DistilBERT + custom regex engine
-* 500+ testers
-* F1 Score: **0.98**
-* Deployment: Streamlit UI with clean UX
-
----
-
-### 🤖 **ConversoAI — Chatbot With Memory**
-
-*Chatbot that remembers everything like your best friend… but smarter.*
-
-* LangChain memory
-* RAG-powered replies
-* 30% fewer repetitive answers
-* Embeddings stored for long-term recall
-
----
-
-### ✍️ **LSTMind — Predicts Your Next Word**
-
-* “Hamlet” dataset
-* Multi-layer LSTM
-* Predicts what you’ll type next (creepy but cool)
-* Streamlit UI for live testing
-
----
-
-### 🧭 **Loan Picks Dashboard (Next.js + AI Chatbot)**
-
-* Personalized loan recommendations
-* Full product explorer
-* AI chatbot powered by embeddings
-* Beautiful Tailwind + shadcn UI
-
----
-
-# 🏅 **Achievements (Flex Zone)**
-
-* 160-day coding streak on GFG
-* Completed high-level ML/AI bootcamps
-* Built 25+ projects across AI, ML, Full Stack & Data
-* Helped multiple students crack DSA + ML interviews
-* Constantly levelling up LLM + MLOps skills
-
----
-
-# 🎵 **Outside Tech (Yes, I Have a Life)**
-
-* Obsessed with design + clean UIs
-* Lowkey spiritual because debugging needs divine intervention
-* Big fan of 90s music & calm vibes
-* Touching grass once every 17 business days
-* Gym + code = daily routine
-
----
-
-# 🔗 Connect With Me
-
-<div align="left">
-
-<!-- LinkedIn -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tanmay-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanmay-kshirsagar)
-
-<!-- GitHub -->
-[![GitHub](https://img.shields.io/badge/GitHub-Tanmay1112004-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tanmay1112004)
-
-<!-- Portfolio -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-Tanmay-ff69b4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://tanmayportfolio.ccbp.tech/)
-
-<!-- Gmail -->
-[![Email](https://img.shields.io/badge/Email-tanmaykshirsagar001@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanmaykshirsagar001@gmail.com)
-
-<!-- Twitter / X -->
-[![Twitter](https://img.shields.io/badge/Twitter-@TanmayKshi40202-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/TanmayKshi40202?s=09)
-
-<!-- Discord -->
-[![Discord](https://img.shields.io/badge/Discord-Tanmay-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/N3XcjJe3)
-
-<!-- Mobile Number -->
-<span style="font-size:16px;">📱 +91 9322663386</span>
-
-</div>
-
-
-
----
-
-# 🐍 **Contribution Snake**
-
+ 
+## 🛠️ Tech Stack
+ 
 <div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg)
-
-</div>  
-
+ 
+### ☁️ Cloud & Infrastructure
+<img src="https://skillicons.dev/icons?i=aws,linux,ubuntu,terraform,ansible,bash&theme=dark" />
+ 
+### ⚙️ CI/CD & Version Control
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,jenkins,maven&theme=dark" />
+ 
+### 🐳 Containers & Orchestration
+<img src="https://skillicons.dev/icons?i=docker,kubernetes&theme=dark" />
+ 
+### 📊 Monitoring
+<img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" />
+ 
+### 💻 Languages & Databases
+<img src="https://skillicons.dev/icons?i=python,js,mysql,fastapi&theme=dark" />
+ 
+### 🔧 Tools
+<img src="https://skillicons.dev/icons?i=vscode,postman&theme=dark" />
+ 
+</div>
+ 
+<details>
+<summary><b>☁️ AWS Services I Work With (click to expand)</b></summary>
+<br/>
+ 
+`EC2` `S3` `IAM` `VPC` `EBS` `RDS` `ALB` `Auto Scaling` `Route 53` `Lambda` `CloudWatch` `CloudTrail` `SNS` `DynamoDB` `CloudFormation` `Secrets Manager` `Elastic Beanstalk`
+ 
+Also: `SonarQube` · `Trivy` · `Minikube` · `Docker Compose` · `AWS CLI`
+ 
+</details>
+ 
 ---
-
-# ⚡ **If it runs on Python, JavaScript, data, cloud, or GPUs — I can build it.**
-
-I don’t overpromise. I ship.
-Let’s build something crazy. 🔥💻
-
+ 
+## 🚀 Featured Projects
+ 
+<table>
+<tr>
+<td width="50%" valign="top">
+ 
+### 🏗️ Three-Tier Architecture on AWS
+VPC with public/private subnets, ALB, Auto Scaling and RDS — fully provisioned with Terraform and secured with IAM + Secrets Manager.
+ 
+`AWS` `Terraform` `VPC` `EC2` `ALB` `RDS`
+ 
+</td>
+<td width="50%" valign="top">
+ 
+### 📊 DevOps Monitoring Dashboard
+FastAPI + MySQL app with health checks, containerized with Docker and deployed on Elastic Beanstalk.
+ 
+`Python` `FastAPI` `Docker` `Elastic Beanstalk`
+ 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+ 
+### 🐧 Linux Server Automation
+Server administration (users, permissions, services) and Apache setup automated with Ansible on EC2.
+ 
+`Linux` `Bash` `Ansible` `EC2`
+ 
+</td>
+<td width="50%" valign="top">
+ 
+### 🔄 CI/CD with Jenkins & SonarQube
+Jenkinsfile pipeline: GitHub → Maven build → SonarQube static code analysis.
+ 
+`Jenkins` `Maven` `SonarQube` `GitHub`
+ 
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+ 
+### 🐳 Dockerized App with MySQL
+Multi-container environment using Docker Compose with networking, volumes and service management.
+ 
+`Docker` `Docker Compose` `MySQL`
+ 
+</td>
+</tr>
+</table>
+ 
 ---
+ 
+## 📚 Currently Learning
+ 
+<div align="center">
+ 
+![Kubernetes](https://img.shields.io/badge/Kubernetes-In%20Progress-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![ArgoCD](https://img.shields.io/badge/ArgoCD-GitOps-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-Advanced%20Pipelines-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-Metrics-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-Dashboards-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy-Security%20Scanning-1904DA?style=for-the-badge&logo=aqua&logoColor=white)
+ 
+</div>
+ 
+---
+ 
+## 🎯 Roles I'm Looking For
+ 
+| ☁️ Cloud | ⚙️ DevOps | 🐧 Infrastructure |
+|---|---|---|
+| AWS Cloud Support Engineer | DevOps Engineer / Trainee | Linux Administrator |
+| Cloud Engineer | CI/CD Engineer | Infrastructure Support Engineer |
+| Cloud Operations Engineer | Technical Support Engineer (Cloud) | Systems Support Engineer |
+ 
+---
+ 
+## 📈 GitHub Stats
+ 
+<div align="center">
+ 
+<img src="https://github-readme-stats.vercel.app/api?username=Tanmay1112004&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&count_private=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanmay1112004&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" width="48%" />
+ 
+<br/>
+ 
+<img src="https://streak-stats.demolab.com?user=Tanmay1112004&theme=radical&hide_border=true&background=0D1117" width="70%" />
+ 
+<br/>
+ 
+<img src="https://github-profile-trophy.vercel.app/?username=Tanmay1112004&theme=radical&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" />
+ 
+<br/>
+ 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanmay1112004&theme=react-dark&hide_border=true&bg_color=0D1117&color=00D9FF&line=FF4F9A&point=FFFFFF" width="95%" />
+ 
+</div>
+ 
+---
+ 
+## 🐍 Contribution Snake
+ 
+<div align="center">
+ 
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+ 
+</div>
+ 
+---
+ 
+## 🤝 Let's Connect
+ 
+<div align="center">
+ 
+<a href="https://www.linkedin.com/in/tanmay-kshirsagar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/Tanmay1112004"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://tanmayportfolio.ccbp.tech/"><img src="https://img.shields.io/badge/Portfolio-FF69B4?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
+<a href="mailto:tanmaykshirsagar001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+ 
+<br/><br/>
+ 
+### ⚡ *Turning cloud concepts into real-world engineering projects.*
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" />
+ 
+</div>
+ 
